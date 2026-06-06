@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Create Account | Placement Copilot</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    min-height:100vh;
+}
+
+.left-panel{
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+    color:white;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.left-panel h1{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.left-panel p{
+    font-size:18px;
+    opacity:.9;
+    line-height:1.8;
+}
+
+.right-panel{
+    background:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.register-card{
+    width:100%;
+    max-width:450px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.title{
+    font-size:32px;
+    font-weight:700;
+    color:#111827;
+}
+
+.subtitle{
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+.form-control{
+    height:55px;
+    border-radius:12px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#2563eb;
+}
+
+.btn-register{
+    background:#2563eb;
+    color:white;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-register:hover{
+    background:#1d4ed8;
+}
+
+.login-link{
+    text-decoration:none;
+    font-weight:600;
+    color:#2563eb;
+}
+
+@media(max-width:991px){
+
+    .left-panel{
+        display:none;
+    }
+
+    .right-panel{
+        padding:30px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container-fluid">
+
+<div class="row">
+
+    <!-- LEFT SECTION -->
+
+    <div class="col-lg-6 left-panel">
+
+        <h1>
+            🚀 Placement Copilot
+        </h1>
+
+        <p>
+            Build your career with AI-powered resume analysis,
+            mock interviews, aptitude preparation and placement guidance.
+        </p>
+
+        <div class="mt-5">
+
+            <h5>✓ Resume Analyzer</h5>
+
+            <h5 class="mt-3">✓ Interview Preparation</h5>
+
+            <h5 class="mt-3">✓ Aptitude Practice</h5>
+
+            <h5 class="mt-3">✓ Mock Interview Feedback</h5>
+
+        </div>
+
+    </div>
+
+    <!-- RIGHT SECTION -->
+
+    <div class="col-lg-6 right-panel">
+
+        <div class="register-card">
+
+            <div class="logo">
+                Placement Copilot
+            </div>
+
+            <h2 class="title">
+                Create Account
+            </h2>
+
+            <p class="subtitle">
+                Create your account and start preparing for placements.
+            </p>
+
+            <form action="/register" method="POST">
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        name="name"
+                        class="form-control"
+                        placeholder="Enter your name"
+                        required>
+
+                </div>
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        name="password"
+                        class="form-control"
+                        placeholder="Create password"
+                        required>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-register w-100">
+
+                    Create Account
+
+                </button>
+
+            </form>
+
+            <p class="text-center mt-4">
+
+                Already have an account?
+
+                <a href="/" class="login-link">
+                    Login
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,250 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Login | Placement Copilot</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#0f172a;
+    min-height:100vh;
+}
+
+.left-panel{
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #7c3aed
+    );
+    color:white;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:60px;
+}
+
+.left-panel h1{
+    font-size:48px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.left-panel p{
+    font-size:18px;
+    opacity:.9;
+    line-height:1.8;
+}
+
+.right-panel{
+    background:white;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-card{
+    width:100%;
+    max-width:450px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.title{
+    font-size:32px;
+    font-weight:700;
+    color:#111827;
+}
+
+.subtitle{
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+.form-control{
+    height:55px;
+    border-radius:12px;
+}
+
+.form-control:focus{
+    box-shadow:none;
+    border-color:#2563eb;
+}
+
+.btn-login{
+    background:#2563eb;
+    color:white;
+    height:55px;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-login:hover{
+    background:#1d4ed8;
+    color:white;
+}
+
+.register-link{
+    text-decoration:none;
+    font-weight:600;
+    color:#2563eb;
+}
+
+.stat-box{
+    background:rgba(255,255,255,0.12);
+    padding:18px;
+    border-radius:15px;
+    margin-top:20px;
+}
+
+@media(max-width:991px){
+
+    .left-panel{
+        display:none;
+    }
+
+    .right-panel{
+        padding:30px;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container-fluid">
+
+<div class="row">
+
+    <div class="col-lg-6 left-panel">
+
+        <h1>
+            🚀 Placement Copilot
+        </h1>
+
+        <p>
+            Prepare smarter with AI-powered resume analysis,
+            mock interviews, aptitude practice and placement guidance.
+        </p>
+
+        <div class="stat-box">
+            <h5>📄 Resume Analyzer</h5>
+            <p class="mb-0">Get ATS score and AI suggestions.</p>
+        </div>
+
+        <div class="stat-box">
+            <h5>🎯 Mock Interview</h5>
+            <p class="mb-0">Practice resume-based interview questions.</p>
+        </div>
+
+        <div class="stat-box">
+            <h5>🧠 Aptitude Practice</h5>
+            <p class="mb-0">Generate unlimited aptitude questions.</p>
+        </div>
+
+    </div>
+
+    <div class="col-lg-6 right-panel">
+
+        <div class="login-card">
+
+            <div class="logo">
+                Placement Copilot
+            </div>
+
+            <h2 class="title">
+                Welcome Back
+            </h2>
+
+            <p class="subtitle">
+                Login and continue your placement preparation journey.
+            </p>
+
+            <form action="/" method="POST">
+
+                <div class="mb-3">
+
+                    <label class="form-label">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        class="form-control"
+                        placeholder="Enter your email"
+                        required>
+
+                </div>
+
+                <div class="mb-4">
+
+                    <label class="form-label">
+                        Password
+                    </label>
+
+                    <input
+                        type="password"
+                        name="password"
+                        class="form-control"
+                        placeholder="Enter password"
+                        required>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="btn btn-login w-100">
+
+                    Login
+
+                </button>
+
+            </form>
+
+            <p class="text-center mt-4">
+
+                Don't have an account?
+
+                <a href="/register" class="register-link">
+                    Create Account
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
+

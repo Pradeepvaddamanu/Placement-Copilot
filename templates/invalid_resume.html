@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Invalid Resume</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        body{
+            background:#f8fafc;
+            font-family:'Poppins',sans-serif;
+        }
+
+        .error-card{
+            max-width:650px;
+            margin:100px auto;
+            background:white;
+            padding:40px;
+            border-radius:16px;
+            text-align:center;
+            box-shadow:0 4px 20px rgba(0,0,0,0.08);
+        }
+
+        .icon{
+            font-size:60px;
+            margin-bottom:15px;
+        }
+
+        h2{
+            color:#dc2626;
+            font-weight:700;
+        }
+
+        p{
+            color:#6b7280;
+            margin-top:15px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="error-card">
+
+    <div class="icon">
+        ⚠️
+    </div>
+
+    <h2>Invalid Resume Detected</h2>
+
+    <p>
+        The uploaded document does not appear to be a valid resume.
+        Please upload a resume containing sections like Skills,
+        Education, Projects, Experience or Certifications.
+    </p>
+
+    <a href="/resume" class="btn btn-primary mt-3">
+        Upload Another Resume
+    </a>
+
+</div>
+
+</body>
+</html>

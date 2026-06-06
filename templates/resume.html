@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Analyzer</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container py-5">
+
+        <div class="card shadow-lg border-0 rounded-4 p-5">
+    
+            <h1 class="fw-bold mb-3">
+                📄 Resume Analyzer
+            </h1>
+    
+            <p class="text-muted">
+                Upload your resume and receive ATS score,
+                missing keywords and AI suggestions.
+            </p>
+    
+            <div class="alert alert-primary mt-4">
+                ✓ ATS Score Analysis<br>
+                ✓ Missing Keywords Detection<br>
+                ✓ Resume Improvement Suggestions
+            </div>
+    
+            <form action="/upload_resume" method="POST" enctype="multipart/form-data">
+                <div class="mb-3">
+                    <input
+                        type="file"
+                        class="form-control"
+                        name="resume"
+                        required>
+                </div>
+    
+                <button class="btn btn-primary btn-lg">
+                    Analyze Resume
+                </button>
+    
+            </form>
+    
+        </div>
+    
+    </div>
+
+</body>
+</html>
